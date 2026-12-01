@@ -35,7 +35,7 @@ const districts = ["Chikkamagaluru", "Hassan", "Shivamogga", "Uttara Kannada"];
 
 export default function Home() {
   return (
-    <main>
+    <main id="top">
       <header className="site-header">
         <a className="brand" href="/" aria-label="Malnad Brigade home">
           <span className="brand-mark">MB</span>
