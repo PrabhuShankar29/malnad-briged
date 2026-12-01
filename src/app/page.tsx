@@ -142,7 +142,7 @@ export default function Home() {
           <p>OUR LAND. OUR PEOPLE. OUR FUTURE.</p>
           <div className="footer-links"><a href="/about">About</a><a href="/our-region">Our Region</a><a href="/issues-and-initiatives">Issues & Initiatives</a><a href="/join">Join Us</a></div>
         </div>
-        <div className="footer-bottom"><span>© {new Date().getFullYear()} Malnad Brigade</span><span>A proposed, nonpartisan people's initiative.</span><a href="#top" onClick={(event) => { event.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }}>Back to top ↑</a></div>
+        <div className="footer-bottom"><span>© {new Date().getFullYear()} Malnad Brigade</span><span>A proposed, nonpartisan people's initiative.</span><a href="#top">Back to top ↑</a></div>
       </footer>
     </main>
   );
